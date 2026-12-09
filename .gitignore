@@ -1,0 +1,21 @@
+# Editor & IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Unpacked intermediate EPUB & test builds
+work/raw_epub/
+test_*.epub
+*.tmp
+*.bak
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
