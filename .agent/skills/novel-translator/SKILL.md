@@ -1,11 +1,11 @@
 ---
 name: novel-translator
-description: 《愿这双手捧起幸福》日译中 EPUB 自动化翻译工作流。用于解包日文 EPUB、依据 AGENTS.md 与 glossary.md 分批并发翻译、审校假名残留与翻译腔，并重新打包为中文 EPUB。
+description: 《愿你手拥幸福》日译中 EPUB 自动化翻译工作流。用于解包日文 EPUB、依据 AGENTS.md 与 glossary.md 分批并发翻译、审校假名残留与翻译腔，并重新打包为中文 EPUB。
 ---
 
 # Novel Translator 工作流指南
 
-本技能定义《愿这双手捧起幸福》（`願わくばこの手に幸福を - ショーン田中.epub`）从日文原版 EPUB 到中文 EPUB 的标准自动化翻译流程。
+本技能定义《愿你手拥幸福》（`願わくばこの手に幸福を - ショーン田中.epub`）从日文原版 EPUB 到中文 EPUB 的标准自动化翻译流程。
 
 ## 前置检查
 
@@ -62,7 +62,7 @@ python -c "import json, re, pathlib; ja_dir, zh_dir = pathlib.Path('work/ja'), p
 确认 `work/zh/` 下目标章节全部通过审校后，执行打包命令生成中文 EPUB：
 
 ```powershell
-python scripts/epub_tool.py pack "願わくばこの手に幸福を - ショーン田中.epub" "愿这双手捧起幸福.epub"
+python scripts/epub_tool.py pack "願わくばこの手に幸福を - ショーン田中.epub" "愿你手拥幸福.epub"
 ```
 
 打包脚本会自动：
